@@ -3,7 +3,7 @@ requires = [
     "hatchling==1.33.0",
     "hatch-vcs==0.5.0",
     "pyotp==2.12.5",
-    "qrcode==8.2",
+    "qrcode==8.3.1",
     "pyzbar==0.1.9",
     "pillow==12.3.0",
 ]
@@ -38,7 +38,7 @@ classifiers = [
 ]
 dependencies = [
     "pyotp==2.12.5",
-    "qrcode==8.2",
+    "qrcode==8.3.1",
     "pyzbar==0.1.9",
     "pillow==12.3.0",
 ]
